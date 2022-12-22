@@ -17,3 +17,5 @@ The first thing to do is to set up the database:
 - navigate to `/plugins/Kudos`
 - enter your database credentials in the `mysql.yml` file
 - restart your server
+
+This page is under construction
