@@ -11,7 +11,7 @@ Notifies players about a kudo award.
 
 ### Impressions
 
-![notification-mode broadcast](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
+![notification-mode broadcast](https://media.giphy.com/media/zg1JlSMlPyK0iuLH9i/giphy.gif)
 <br>Notification-Mode: `broadcast`
 <br>
 <br>
