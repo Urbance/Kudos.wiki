@@ -12,11 +12,11 @@ Notifies players about a kudo award.
 ### Impressions
 
 ![notification-mode broadcast](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
-<br>Notification-Mode `broadcast`
+<br>Notification-Mode: `broadcast`
 <br>
 <br>
 ![notification-mode private](https://media.giphy.com/media/ShWHNC4YgZQjnBBxY8/giphy.gif)
-<br>Notification-Mode `private`
+<br>Notification-Mode: `private`
 <br>
 
 
