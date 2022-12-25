@@ -10,4 +10,14 @@ Notifies players about a kudo award.
 | playsound-type | Determines the playsound-type. <br>**Possible values:** All available values are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) <br>**Default value:** `ENTITY_PLAYER_LEVELUP` | 
 
 ### Impressions
-Incomming.
+
+![notification-mode broadcast](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
+<br>Notification-Mode `broadcast`
+<br>
+<br>
+![notification-mode private](https://media.giphy.com/media/ShWHNC4YgZQjnBBxY8/giphy.gif)
+<br>Notification-Mode `private`
+<br>
+
+
+
