@@ -20,7 +20,7 @@ Notifies players about a kudo award.
 <br>
 
 ## Milestones
-A milestone is sent after a certain, adjustable span.
+A milestone is sent after a certain, adjustable span of kudos.
 <br>Currently it's only a costum message with a costum playsound. 
 
 ### Configuration
