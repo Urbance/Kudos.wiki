@@ -18,4 +18,4 @@ The first thing to do is to set up the database:
 - enter your database credentials in the `mysql.yml` file
 - restart your server
 
-This page is under construction
+[Installation and Setup Video Tutorial](https://www.youtube.com/watch?v=hmIXCLzd1JQ)
