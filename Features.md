@@ -1,3 +1,17 @@
+## Introduction
+This page presents all available features including their setting options in `config.yml`.
+
+## General
+General plugin settings.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| update-notification | Notifies about a new update via console. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
+| prefix | Sets global plugin prefix. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&7[&eKudos&7] ` | 
+| kudo-award-cooldown | Determines in what time interval a player may award a kudo in seconds. <br>**Possible values:** Any integer<br>**Default value:** `900` | 
+| debug-mode | Prints more informations in case of a bug in the console. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
+
 ## Kudo-Award-Notification
 Notifies players about a kudo award. 
 
@@ -18,6 +32,22 @@ Notifies players about a kudo award.
 ![notification-mode private](https://media.giphy.com/media/ShWHNC4YgZQjnBBxY8/giphy.gif)
 <br>Notification-Mode: `private`
 <br>
+
+## Award-Item
+A player receives an item award as soon as the player gets a kudo.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| enabled | Enable/Disable Award-Item. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
+| use-lore | Enable/Disable item lore. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
+| item | Determines the item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) <br>**Default value:** `COOKIE` | 
+| item-name | Sets the item name. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&6Hot Baked Cookie` | 
+| item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&8Ingredients:'`<br>`- '&8- Wheat'`<br>`- '&8- Cocoa Beans'` | 
+| amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
+
+### Impressions
+![award-item preview](https://i.ibb.co/Bsx0xjS/Award-Item.png)
 
 ## Milestones
 A milestone is sent after a certain, adjustable span of kudos.
