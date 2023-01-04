@@ -1,5 +1,3 @@
-**## _Wiki is still under construction_ ##**
-
 Welcome to the **Kudos** wiki!
 
 The goal of this wiki is to give you an overview of this plugin, 
