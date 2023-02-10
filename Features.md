@@ -61,6 +61,13 @@ A milestone is sent after a certain, adjustable span of kudos.
 | span-between-kudos | Determines the span in which a milestone is reached. <br>**Possible values:** any selectable number <br>**Default value:** `10` |
 | enable-playsound | Enable/Disable playsound on a milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
 | playsound-type | Determines the playsound-type. <br>**Possible values:** all available values are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) <br>**Default value:** `ENTITY_PLAYER_LEVELUP` | 
+| reward.enabled | Enable/Disable reward on a milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
+| reward.use-lore | Sets an item lore. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
+| reward.item | Determines the item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) <br>**Default value:** `MILK_BUCKET` |
+| reward.item-name | Sets the item name. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&6Cold milk` | 
+| reward.item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Suitable for cookies'` | 
+| reward.amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
+ 
 
 ### Impressions
 ![milestone preview](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
