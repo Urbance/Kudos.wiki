@@ -25,7 +25,6 @@ Notifies players about a kudo award.
 | playsound-type | Determines the playsound-type. <br>**Possible values:** all available values are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) <br>**Default value:** `ENTITY_PLAYER_LEVELUP` | 
 
 ### Impressions
-
 ![notification-mode broadcast](https://media.giphy.com/media/zg1JlSMlPyK0iuLH9i/giphy.gif)
 <br>Notification-Mode: `broadcast`
 <br>
@@ -44,7 +43,7 @@ A player receives an item award as soon as the player gets a kudo.
 | use-lore | Enable/Disable item lore. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
 | item | Determines the item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) <br>**Default value:** `COOKIE` | 
 | item-name | Sets the item name. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&6Hot Baked Cookie` | 
-| item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&8Ingredients:'`<br>`- '&8- Wheat'`<br>`- '&8- Cocoa Beans'` | 
+| item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Ingredients:'`<br>`- '&7- Wheat'`<br>`- '&7- Cocoa Beans'` | 
 | amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
 
 ### Impressions
@@ -68,7 +67,6 @@ A milestone is sent after a certain, adjustable span of kudos.
 | reward.item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Suitable for cookies'` | 
 | reward.amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
  
-
 ### Impressions
 ![milestone preview](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
 
