@@ -33,6 +33,20 @@ Notifies players about a kudo award.
 <br>Notification-Mode: `private`
 <br>
 
+## Kudo-Award-Limitation
+Determines how many Kudos a player may receive in a time period.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| enabled | Enable/Disable Kudo-Award-Limitation. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
+| cooldown | Determines the time period in seconds. <br>**Possible values:** Any integer <br>**Default value:** `86400` | 
+| max-kudos-to-receive | Determines how much Kudos a player can receive. <br>**Possible values:** Any integer <br>**Default value:** `5` | 
+
+### Impressions
+Impression will be added.
+<br>
+
 ## Award-Item
 A player receives an item award as soon as the player gets a kudo.
 
