@@ -39,7 +39,7 @@ The first thing to do is to set up the database:
 | kudmin reload | | Reload plugin files |
 
 ## Placeholders
-<br>Some placeholders can be used with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+Some placeholders can be used with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 | Placeholder | Description |
 | ------------- | ------------- |
 | %kudos_player_name% | Shows own username. <br>**Support PAPI:** `true` | 
