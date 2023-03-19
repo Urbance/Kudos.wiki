@@ -8,7 +8,7 @@ General plugin settings.
 | Option | Description | 
 | ------------- | ------------- | 
 | update-notification | Notifies about a new update via console. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
-| prefix | Sets global plugin prefix. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&7[&eKudos&7] ` | 
+| prefix | Sets global plugin prefix. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&7» &eKudos&7: ` | 
 | kudo-award-cooldown | Determines in what time interval a player may award a kudo in seconds. <br>**Possible values:** Any integer<br>**Default value:** `900` | 
 | debug-mode | Prints more informations in case of a bug in the console. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
 | useSQL | Determines if data should be stored via MySQL. <br>**Possible values:** `true` <br>**Default value:** `true` | 
