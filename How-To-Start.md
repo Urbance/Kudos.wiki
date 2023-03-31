@@ -23,12 +23,12 @@ The first thing to do is to set up the database:
 ## Commands and Permissions
 | Command | Permission | Description |
 | ------------- | ------------- | ------------- |
-| <b>👥 Player  | kudos.* | bypass permission |
+| | kudos.* | bypass permission |
 | kudo [player]  | kudos.award  | Award a player a Kudo | 
 | kudos  | kudos.gui  | Open GUI  |
 | kudos [player]  | kudos.show  | Displays the Kudos from a player |
-| ⠀| | |
-| <b>⚙️ Administrator  | kudmin | bypass permission |
+| | |
+| | kudmin | bypass permission for kudmin commands |
 | kudmin | | Show plugin version |
 | kudmin help  | | Show help page |
 | kudmin add [kudos/assigned_kudos] [player] [amount] | | Add Kudos for a player |
