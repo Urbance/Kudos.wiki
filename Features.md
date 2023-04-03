@@ -9,11 +9,18 @@ General plugin settings.
 | ------------- | ------------- | 
 | update-notification | Notifies about a new update via console. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
 | prefix | Sets global plugin prefix. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&7» &eKudos&7: ` | 
-| kudo-award-cooldown | Determines in what time interval a player may award a kudo in seconds. <br>**Possible values:** Any integer<br>**Default value:** `900` | 
 | debug-mode | Prints more informations in case of a bug in the console. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
-| useSQL | Determines if data should be stored via MySQL. <br>**Possible values:** `true` <br>**Default value:** `true` | 
+| use-SQL | Determines if data should be stored via MySQL. <br>**Possible values:** `true` <br>**Default value:** `true` | 
 
-## Kudo-Award-Notification
+## kudo-award
+General settings for kudo awards.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| kudo-award-cooldown | Determines in what time interval a player may award a kudo in seconds. <br>**Possible values:** Any integer<br>**Default value:** `900` | 
+
+## kudo-award.notification
 Notifies players about a kudo award. 
 
 ### Configuration
@@ -33,7 +40,7 @@ Notifies players about a kudo award.
 <br>Notification-Mode: `private`
 <br>
 
-## Kudo-Award-Limitation
+## kudo-award.limitation
 Determines how many Kudos a player may receive in a time period.
 
 ### Configuration
@@ -47,7 +54,7 @@ Determines how many Kudos a player may receive in a time period.
 Impression will be added.
 <br>
 
-## Award-Item
+## kudo-award.rewards.award-item
 A player receives an item award as soon as the player gets a kudo.
 
 ### Configuration
@@ -63,7 +70,16 @@ A player receives an item award as soon as the player gets a kudo.
 ### Impressions
 ![award-item preview](https://i.ibb.co/Bsx0xjS/Award-Item.png)
 
-## Milestones
+## kudo-award.rewards.command-rewards
+A player receives an item award as soon as the player gets a kudo.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| enabled | Enable/Disable command rewards. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
+| commands| List of commands that are executed after an award. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- xp add %kudos_player_name% 10` | 
+
+## kudo-award.milestones
 A milestone is sent after a certain, adjustable span of kudos.
 <br>Currently it's only a costum message with a costum playsound. 
 
@@ -83,4 +99,3 @@ A milestone is sent after a certain, adjustable span of kudos.
  
 ### Impressions
 ![milestone preview](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
-
