@@ -71,7 +71,7 @@ A player receives an item award as soon as the player gets a kudo.
 ![award-item preview](https://i.ibb.co/Bsx0xjS/Award-Item.png)
 
 ## kudo-award.rewards.command-rewards
-A player receives an item award as soon as the player gets a kudo.
+Performs custom commands after a kudo.
 
 ### Configuration
 | Option | Description | 
@@ -81,7 +81,6 @@ A player receives an item award as soon as the player gets a kudo.
 
 ## kudo-award.milestones
 A milestone is sent after a certain, adjustable span of kudos.
-<br>Currently it's only a costum message with a costum playsound. 
 
 ### Configuration
 | Option | Description | 
@@ -90,12 +89,30 @@ A milestone is sent after a certain, adjustable span of kudos.
 | span-between-kudos | Determines the span in which a milestone is reached. <br>**Possible values:** any selectable number <br>**Default value:** `10` |
 | enable-playsound | Enable/Disable playsound on a milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
 | playsound-type | Determines the playsound-type. <br>**Possible values:** all available values are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) <br>**Default value:** `ENTITY_PLAYER_LEVELUP` | 
-| reward.enabled | Enable/Disable reward on a milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
-| reward.use-lore | Sets an item lore. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
-| reward.item | Determines the item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) <br>**Default value:** `MILK_BUCKET` |
-| reward.item-name | Sets the item name. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&6Cold milk` | 
-| reward.item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Suitable for cookies'` | 
-| reward.amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
  
 ### Impressions
 ![milestone preview](https://media.giphy.com/media/BXOwZprvPmBdhvmuif/giphy.gif)
+
+## kudo-award.milestones.award-item
+Grants an award item on a milestone.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| enabled | Enable/Disable award-item on milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `true` |
+| use-lore | Sets an item lore. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
+| item | Determines the item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) <br>**Default value:** `MILK_BUCKET` |
+| item-name | Sets the item name. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&6Cold milk` | 
+| item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Suitable for cookies'` | 
+| amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
+
+## kudo-award.milestones.command-rewards
+Performs custom commands on milestones.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| enabled | Enable/Disable command-rewards on milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
+| commands| List of commands that are executed on a milestone. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- xp add %kudos_player_name% 10` | 
+
+
