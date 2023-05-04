@@ -1,7 +1,7 @@
 ## Introduction
 This page presents all available features including their setting options in `config.yml`.
 
-## General
+## general
 General plugin settings.
 
 ### Configuration
@@ -10,7 +10,7 @@ General plugin settings.
 | update-notification | Notifies about a new update via console. <br>**Possible values:** `true` `false` <br>**Default value:** `true` | 
 | prefix | Sets global plugin prefix. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&7» &eKudos&7: ` | 
 | debug-mode | Prints more informations in case of a bug in the console. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
-| use-SQL | Determines if data should be stored via MySQL. <br>**Possible values:** `true` <br>**Default value:** `true` | 
+| use-SQL | Determines whether data should be stored on a database server. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
 
 ## kudo-award
 General settings for kudo awards.
