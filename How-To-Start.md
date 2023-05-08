@@ -2,7 +2,6 @@ This page helps you to install and setup **Kudos** on your Minecraft server.
 <br>If you have any questions or issues, please consider to [contact me](https://github.com/Urbance/Kudos/wiki#questions-suggestions-issues)! 
 
 ## Requirements
-- MySQL Database
 - Java 17 or later
 - Spigot server with 1.19.X
 
