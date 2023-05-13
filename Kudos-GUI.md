@@ -10,6 +10,8 @@ This page presents the Kudos with all available settings.
 | slot.[item-section-name].item | Sets item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | slot.[item-section-name].item-name | Sets name of the item. <br>**Possible values:** Any string, supports format codes |
 | slot.[item-section-name].item-slot | Sets the slot where the items should be placed. <br>**Possible values:** 0 to 8 |
+| slot.[item-section-name].lore | Set item lore. <br>**Possible values:** Any string, supports format codes, as list |
+| slot.top3.not-assigned | Set placeholder text, if there isn't three players with Kudos registered. <br>**Possible values:** Any string, supports format codes, as list <br>**Default value:** `&eNot assigned` |
 
 ### Impressions
 ![Default Kudos GUI](https://i.imgur.com/KfpORvA.png)
