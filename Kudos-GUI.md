@@ -7,7 +7,7 @@ This page presents the Kudos with all available settings.
 | title | Sets title of the GUI. <br>**Possible values:** Any string, supports format codes <br>**Default value:** `&rKudos` | 
 | slot | In this section, items can be edited that are displayed in the GUI. | 
 | slot.[item-section-name] | Determines default name the item. Not editable. <br>**Possible values:** `true` `false` <br>**Default value:** `statistics` `help` 'top3' |
-| slot.[item-section-name].item | Sets item. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
+| slot.[item-section-name].item | Sets item. If the value `PLAYERHEAD` is set, the head from player is displayed. <br>**Possible values:** All available items are listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | slot.[item-section-name].item-name | Sets name of the item. <br>**Possible values:** Any string, supports format codes |
 | slot.[item-section-name].item-slot | Sets the slot where the items should be placed. <br>**Possible values:** 0 to 8 |
 | slot.[item-section-name].lore | Set item lore. <br>**Possible values:** Any string, supports format codes, as list |
