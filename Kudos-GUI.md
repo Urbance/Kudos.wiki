@@ -14,4 +14,4 @@ This page presents the Kudos with all available settings.
 | slot.top3.not-assigned | Set placeholder text, if there isn't three players with Kudos registered. <br>**Possible values:** Any string, supports format codes, as list <br>**Default value:** `&eNot assigned` |
 
 ### Impressions
-![Default Kudos GUI](https://i.imgur.com/KfpORvA.png)
+![Default Kudos GUI](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjQyODA3MzI4Y2JhZTI3MzIzYTI1ZDZkMjQxYjUyYWNlY2NiMWUxMCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/ohLlAJdrAoHLpELVXw/giphy.gif)
