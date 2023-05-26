@@ -7,8 +7,8 @@ This page helps you to install and setup **Kudos** on your Minecraft server.
 
 ## Installation
 - stop your server
-- download the plugin Kudos.jar
-- drag the Kudos.jar into your plugin folder
+- download Kudos
+- drag Kudus into your plugin folder
 - start your server
 
 ## Database Setup 
