@@ -3,7 +3,7 @@ This page helps you to install and setup **Kudos** on your Minecraft server.
 
 ## Requirements
 - Java 17 or later
-- Spigot server with 1.19.X
+- Spigot server with 1.19.X or higher
 
 ## Installation
 - stop your server
