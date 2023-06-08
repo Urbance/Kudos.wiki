@@ -4,7 +4,7 @@ The goal of this wiki is to give you an overview of this plugin,
 <br>to guarantee a smooth installation and setup and to answer your questions.
 
 ## What is Kudos? 
-**Kudos** is an open source plugin for Minecraft 1.19 Spigot Server.
+**Kudos** is an open source plugin for Minecraft Spigot Server.
 <br>The core of the plugin is that kudos can be awarded to players.
 <br>A kudo is simply like an honor or a praise for a good deed.
 
