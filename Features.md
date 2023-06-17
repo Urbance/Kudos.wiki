@@ -69,6 +69,14 @@ A player receives an item award as soon as the player gets a kudo.
 ### Impressions
 ![award-item preview](https://i.ibb.co/Bsx0xjS/Award-Item.png)
 
+## kudo-award.rewards.xp
+Awards xp to player on kudo award.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| xp | Number of xp to be awarded. <br>**Possible values:** Any integer <br>**Default value:** `0` | 
+
 ## kudo-award.rewards.command-rewards
 Performs custom commands after a kudo.
 
@@ -105,6 +113,14 @@ Grants an award item on a milestone.
 | item-lore | Sets the item lore. <br>**Possible values:** Any string, supports format codes <br>**Default value:**<br>`- '&7Suitable for cookies'` | 
 | amount | Determines the amount. <br>**Possible values:** Any integer<br>**Default value:** `1` | 
 
+## kudo-award.milestones.xp
+Awards xp to player on milestone.
+
+### Configuration
+| Option | Description | 
+| ------------- | ------------- | 
+| xp | Number of xp to be awarded. <br>**Possible values:** Any integer <br>**Default value:** `50` | 
+
 ## kudo-award.milestones.command-rewards
 Performs custom commands on milestones.
 
@@ -113,5 +129,3 @@ Performs custom commands on milestones.
 | ------------- | ------------- | 
 | enabled | Enable/Disable command-rewards on milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
 | commands| List of commands that are executed on a milestone. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- xp add %kudos_player_name% 10` | 
-
-
