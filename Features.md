@@ -84,7 +84,7 @@ Performs custom commands after a kudo.
 | Option | Description | 
 | ------------- | ------------- | 
 | enabled | Enable/Disable command rewards. <br>**Possible values:** `true` `false` <br>**Default value:** `false` | 
-| commands| List of commands that are executed after an award. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- xp add %kudos_player_name% 10` | 
+| commands| List of commands that are executed after an award. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- effect give %kudos_player_name% minecraft:speed 600` | 
 
 ## kudo-award.milestones
 A milestone is sent after a certain, adjustable span of kudos.
@@ -128,4 +128,4 @@ Performs custom commands on milestones.
 | Option | Description | 
 | ------------- | ------------- | 
 | enabled | Enable/Disable command-rewards on milestone. <br>**Possible values:** `true` `false` <br>**Default value:** `false` |
-| commands| List of commands that are executed on a milestone. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- xp add %kudos_player_name% 10` | 
+| commands| List of commands that are executed on a milestone. <br>**Possible values:** `Any command without '/'` <br>**Default value:** `- effect give %kudos_player_name% minecraft:health_boost 600` | 
