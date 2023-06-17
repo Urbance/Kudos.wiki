@@ -1,5 +1,5 @@
 ## Introduction
-This page presents the Kudos with all available settings.
+This page presents the Kudos GUI with all available settings.
 
 ### Configuration
 | Option | Description | 
