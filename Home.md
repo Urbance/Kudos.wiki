@@ -1,3 +1,5 @@
+<u>_**THIS WIKI IS OUTDATED! PLEASE USE [THIS WIKI](https://urbance.gitbook.io/kudos-v3-wiki/)!**_</u>
+
 Welcome to the **Kudos** wiki!
 
 The goal of this wiki is to give you an overview of this plugin, 
