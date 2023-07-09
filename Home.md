@@ -1,4 +1,4 @@
-<u>_**THIS WIKI IS OUTDATED! PLEASE USE [THIS WIKI](https://urbance.gitbook.io/kudos-v3-wiki/)!**_</u>
+<u>_**THIS WIKI IS OUTDATED! PLEASE USE [THIS WIKI](https://urbance.gitbook.io/kudos-v4-wiki/getting-started/home/)!**_</u>
 
 Welcome to the **Kudos** wiki!
 
